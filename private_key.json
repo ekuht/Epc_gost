@@ -1,0 +1,5 @@
+{
+  "algorithm": "GOST R 34.10-2012",
+  "curve": "GOST-R-34.10-2012-test-256",
+  "d": "0x52adb18820e9b29fb9d8dce90942506410946356bc1a89e16c53c23d66f37503"
+}

@@ -1,0 +1,6 @@
+{
+  "algorithm": "GOST R 34.10-2012",
+  "curve": "GOST-R-34.10-2012-test-256",
+  "x": "0x1c07cbdbe004a14ad1a5a3aac5bb520a5e84c0c4dc345890fb337c9bfc971faf",
+  "y": "0x2c297f1fe766496fa16606100e8392246ea8ffe2f3e224a0fdab7dcf7fa704ec"
+}
